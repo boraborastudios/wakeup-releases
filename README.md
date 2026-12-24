@@ -41,7 +41,7 @@ The left side switches off parts of Windows that get in the way; it needs admini
 ## Good to know
 
 - Wakeup updates itself from this page. It has to sit in a folder it may write to, so not in `C:\Program Files`.
-- The exe is not signed, so SmartScreen warns on first start: “More info”, then “Run anyway”.
+- The exe is signed by BoraBora GmbH since 1.3.6. SmartScreen may still ask on the first start of a new version: “More info”, then “Run anyway”.
 - Lists and settings are saved in `%AppData%\Wakeup`. Projector passwords are encrypted for the Windows user.
 - What changed in each version is in the [changelog](CHANGELOG.md).
 

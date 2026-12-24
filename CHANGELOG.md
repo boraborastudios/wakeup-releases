@@ -1,6 +1,11 @@
 # Changelog
 
 
+## 1.3.6 – 24.12.2026
+
+- The exe is signed (Azure Artifact Signing, the studio's account), built by the new “Release” workflow on a version tag.
+- README: feature list at the top and an “as is” note. This changelog. The public download page got the feature list, screenshots and the changelog too.
+
 ## 1.3.5 – 23.12.2026
 
 - Schedule tab: a time to switch on for every device, one to switch off for projectors, on the weekdays you tick. “This PC” can shut itself down and restart at set times.
